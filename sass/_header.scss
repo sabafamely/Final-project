@@ -1,0 +1,22 @@
+header {
+    background-image: url(shoesimg.jpg);
+    background-size: cover;
+    background-position: center;
+
+    .menuitem {
+        color: rgb(205, 205, 205);
+
+        &:hover {
+            color:map-get($theme-colors, dark-red);;
+        }
+    }
+
+    section a {
+        background-color:map-get($theme-colors, dark-red);
+        
+        &:hover{
+        background-color:map-get($theme-colors, red-hover);;
+
+        }
+    }
+}

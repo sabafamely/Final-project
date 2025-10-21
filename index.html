@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKE SHOP</title>
+  <link rel="icon" href="icon/shoes.png">
+  <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body class="p-0 m-0">
+
+  <header class="vh-100">
+
+    <nav class="navbar navbar-expand-lg bg-body-secondary bg-opacity-10 w-100 fixed-top ">
+      <div class="container-fluid flex-lg-column">
+        <button class="btn navbar-toggler border-0 mx-1" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <img src="icon/shoes.png" alt="" width="30px">
+          <!-- <span class="navbar-toggler-icon"></span> -->
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+          <ul class="navbar-nav gap-lg-5">
+
+            <li class="nav-item ">
+              <a class="nav-link menuitem" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link  menuitem" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link  menuitem" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link  menuitem" href="#detail">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="py-5 p-lg-5 p-sm-4 ">
+      <h1 class="text-white py-5">
+        Step Into Your Game.<br>
+        Own the Street.<br>
+        Your Move. Your Style.
+      </h1>
+
+      <a href="#pricing" class="text-decoration-none text-white px-4 py-2 bg-opacity-25 rounded-5">Buy now</a>
+    </section>
+
+  </header>
+  <main>
+
+
+    <section class=" pt-5 text-center " id="features">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 py-5">
+            <img src="icon/flash.png" alt="" width="10%">
+            <h4 class="mt-3">Ultra Speed</h4>
+            <p>
+              Designed for athletes who never stop moving.
+              Feel the power of next-gen cushioning that pushes you forward with every step.
+          </div>
+          <div class="col-md-4 py-5">
+            <img src="icon/wind.png" alt="" width="10%">
+            <h4 class="mt-3">Air Flow</h4>
+            <p>
+              Breathable mesh keeps your feet cool during the hottest runs.
+              Comfort that stays with you all day, every day. </p>
+          </div>
+          <div class="col-md-4 py-5">
+            <img src="icon/shield.png" alt="" width="10%">
+            <h4 class="mt-3">Durable Build</h4>
+            <p>
+              Crafted with premium materials built to last.
+              From gym floors to city streets — it’s made to go the distance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <section class="row g-4 py-5" id="pricing">
+
+        <div class="col-md-4 py-4">
+          <div class="card shadow border-0">
+            <img src="pic/pegasus-premium-5.jpg" class="card-img-top" alt="Sports Shoes" id="img">
+            <div class="card-body text-center">
+              <h5 class="card-title">Air Max 270</h5>
+              <p class="text-secondary">Price: $450</p>
+              <button class="btn btn-dark w-25 add-btn" data-price="450" data-id="1">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 py-1">
+          <div class="card shadow border-0">
+            <img src="pic/nike1.jpg" class="card-img-top" alt="Formal Shoes">
+            <div class="card-body text-center">
+              <h5 class="card-title">ZoomX</h5>
+              <p class="text-secondary">Price: $600</p>
+              <button class="btn btn-dark w-25 add-btn" data-price="600" data-id="2">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 py-4">
+          <div class="card shadow border-0">
+            <img src="pic/nikepic.jpg" class="card-img-top" alt="Walking Shoes">
+            <div class="card-body text-center">
+              <h5 class="card-title">Air Force1</h5>
+              <p class="text-secondary">Price: $520</p>
+              <button class="btn btn-dark w-25 add-btn" data-price="520" data-id="3">Add</button>
+            </div>
+          </div>
+        </div>
+
+        </div>
+        </div>
+
+        <div id="cartBar" class="d-flex justify-content-between align-items-center px-3 py-3 w-50 rounded-5">
+          <div><img src="icon/shopping-cart.png" alt="" width="25px"> <span id="itemCount">0</span> items</div>
+          <div>Total: $<span id="totalPrice">0</span></div>
+          <div class="d-flex gap-2">
+            <button class="btn btn-sm border-0" id="clearCart">Clear</button>
+            <button class="btn btn-sm btn-close bg-secondary rounded-5 mt-1" id="closeBar"></button>
+      </section>
+    </section>
+
+
+
+
+
+    <section id="testimonials" class="py-5 text-center text-light comment">
+      <section class="container">
+        <h2 class="fw-bold mb-5">What Our Customers Say</h2>
+
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <div class="row justify-content-center">
+                <div class="col-md-8">
+                  <div class="p-4 bg-dark rounded shadow-lg">
+                    <p class="fs-5 fst-italic">“The most comfortable sneakers I’ve ever worn — lightweight and stylish!”
+                    </p>
+                    <h6 class="mt-3 text-warning">SABA</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-8">
+                  <div class="p-4 bg-dark rounded shadow-lg">
+                    <p class="fs-5 fst-italic">“Great delivery time and the quality is amazing. Looks exactly like the
+                      photos.”</p>
+                    <h6 class="mt-3 text-info">ANNA</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-8">
+                  <div class="p-4 bg-dark rounded shadow-lg">
+                    <p class="fs-5 fst-italic">“The cushioning feels perfect for long runs. My feet thank me every
+                      time.”</p>
+                    <h6 class="mt-3 text-success">KATI</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-8">
+                  <div class="p-4 bg-dark rounded shadow-lg">
+                    <p class="fs-5 fst-italic">“Perfect fit and super breathable. I wear them every single day.”</p>
+                    <h6 class="mt-3 text-danger">ALI</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-8">
+                  <div class="p-4 bg-dark rounded shadow-lg">
+                    <p class="fs-5 fst-italic">“Totally worth the price. Looks premium and feels even better.”</p>
+                    <h6 class="mt-3 text-warning">AMIR HOSIN</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-8">
+                  <div class="p-4 bg-dark rounded shadow-lg">
+                    <p class="fs-5 fst-italic">“They nailed the design. I get compliments every time I wear them!”</p>
+                    <h6 class="mt-3 text-info">NARGES</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+      </section>
+    </section>
+
+    <section id="detail" class="py-5 bg-light text-center">
+      <div class="container">
+        <div class="row align-items-center">
+
+          <div class="col-md-6 mb-4 mb-md-0">
+            <h2 class="fw-bold text-dark mb-3">Every Step Tells a Story</h2>
+            <p class="text-muted fs-6">
+             Discover our latest shoe, a perfect blend of comfort, durability, and modern style. Its ergonomic design ensures every step feels light and smooth, whether you’re walking around town, exercising, or exploring the city. Crafted with high-quality materials and a sleek, minimalist look, this shoe not only guarantees comfort but also completes your style. Every step matters, and this shoe is your reliable companion for every day and every path
+            </p>
+
+          </div>
+
+          <div class="col-md-6 ">
+            <img src="pic/nike2.jpg" class="img-fluid rounded shadow" alt="Stylish sneakers">
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="py-5 text-center text-light bg-black">
+    <p>© 2025 NikeShop | Designed by Saba Famely</p>
+    <div>
+      <a href="#" class="cursor-pointer me-2"><img src="icon/instagram.png" alt="" width="15px"></a>
+      <a href="#" class="cursor-pointer me-2"><img src="icon/twitter.png" alt="" width="15px"></a>
+      <a href="#" class="cursor-pointer me-2"><img src="icon/pinterest.png" alt="" width="15px"></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const addBtns = document.querySelectorAll('.add-btn');
+      const cartBar = document.getElementById('cartBar');
+      const totalPriceEl = document.getElementById('totalPrice');
+      const itemCountEl = document.getElementById('itemCount');
+      const closeBar = document.getElementById('closeBar');
+      const clearCart = document.getElementById('clearCart');
+      const cartBadge = document.getElementById('cartBadge');
+
+      let total = 0;
+      let count = 0;
+      let isVisible = false;
+      addBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const price = Number(btn.dataset.price);
+          total += price;
+          count++;
+          totalPriceEl.textContent = total.toLocaleString();
+          itemCountEl.textContent = count;
+
+          if (!isVisible) {
+            cartBar.classList.add('show');
+            isVisible = true;
+          }
+        });
+      });
+
+      closeBar.addEventListener('click', () => {
+        cartBar.classList.remove('show');
+        isVisible = false;
+      });
+
+      clearCart.addEventListener('click', () => {
+        total = 0;
+        count = 0;
+        totalPriceEl.textContent = total;
+        itemCountEl.textContent = count;
+
+        cartBadge.style.display = 'none';
+
+        cartBar.classList.remove('show');
+        isVisible = false;
+      });
+    });  
+  </script>
+  
+
+</body>
+
+</html>

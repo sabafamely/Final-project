@@ -1,0 +1,48 @@
+#features {
+  color: map-get($theme-colors, dark);
+  ;
+}
+
+#pricing>div>div {
+  &:hover {
+    filter: grayscale(80%);
+
+  }
+}
+
+.comment {
+  background: linear-gradient(135deg, #000b15 5%, #06203b 15%, #05162ad0 30%, #9eb6ca, #23536b, #000b15);
+  color: #9eb6ca;
+
+  h2 {
+    color: map-get($theme-colors, white);
+    ;
+  }
+}
+
+#cartBar {
+  position: fixed;
+  bottom: 3%;
+  left: 25%;
+  background-color: map-get($theme-colors, dark-gray);
+  color: map-get($theme-colors, white);
+  opacity: 0;
+  transform: translateY(100%);
+  transition: transform 0.5s ease-in-out, opacity 0.4s ease-in-out;
+  z-index: 999;
+}
+
+#cartBar.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+#clearCart {
+  color: map-get($theme-colors, primry);
+  ;
+
+  &:hover {
+    color: map-get($theme-colors, secondray);
+    ;
+  }
+}
